@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\furka\\OneDrive\\Desktop\\GTA6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C5FDDF-9062-D15C-61A0-9E7BB5321C38}|GtaViWatcher.csproj|c:\\users\\furka\\onedrive\\desktop\\gta6\\gtaviwatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C5FDDF-9062-D15C-61A0-9E7BB5321C38}|GtaViWatcher.csproj|solutionrelative:gtaviwatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GtaViWatcher.cs",
+              "DocumentMoniker": "C:\\Users\\furka\\OneDrive\\Desktop\\GTA6\\GtaViWatcher.cs",
+              "RelativeDocumentMoniker": "GtaViWatcher.cs",
+              "ToolTip": "C:\\Users\\furka\\OneDrive\\Desktop\\GTA6\\GtaViWatcher.cs",
+              "RelativeToolTip": "GtaViWatcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:04:51.207Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

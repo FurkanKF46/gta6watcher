@@ -1,0 +1,2 @@
+C:\Users\furka\OneDrive\Desktop\GTA6\bin\Release\net9.0\win-x64\publish\GtaViWatcher.pdb
+C:\Users\furka\OneDrive\Desktop\GTA6\bin\Release\net9.0\win-x64\publish\GtaViWatcher.exe
